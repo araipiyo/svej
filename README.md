@@ -7,6 +7,11 @@
 - [SVEBOK v0.1 日本語版（Markdown）](SVEBOK_v0.1_ja.md)
 - 2026年12月28日初版・継続改訂中の研究草案。
 
+## コラム
+
+- [コラム一覧](columns/index.html)
+- [ソフトウェア開発費用はなぜ指数的に増大するのか](columns/software-development-cost-complexity.html)（2027年1月2日）
+
 ## 活動の構想
 
 - **研究・方法論開発**：SVEBOKを中心とした独立価値評価の知識体系を開発し、実践から検証・改善します。
