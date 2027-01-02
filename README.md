@@ -10,6 +10,7 @@
 ## コラム
 
 - [コラム一覧](columns/index.html)
+- [自社製品企業と受託開発企業は、なぜ異なる進化を遂げるのか](columns/product-vs-contract-development.html)（2027年1月2日）
 - [ソフトウェア開発費用はなぜ指数的に増大するのか](columns/software-development-cost-complexity.html)（2027年1月2日）
 
 ## 活動の構想
