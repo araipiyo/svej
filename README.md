@@ -10,6 +10,7 @@
 ## コラム
 
 - [コラム一覧](columns/index.html)
+- [生成AIで開発生産性が上がったのに、なぜ委託費用は下がらないのか](columns/ai-procurement.html)（2027年1月2日）
 - [1万円の経費に激怒する経営者は、なぜ300億円のシステム開発費を承認するのか](columns/enterprise-it-magic.html)（2027年1月2日）
 - [自社製品企業と受託開発企業は、なぜ異なる進化を遂げるのか](columns/product-vs-contract-development.html)（2027年1月2日）
 - [ソフトウェア開発費用はなぜ指数的に増大するのか](columns/software-development-cost-complexity.html)（2027年1月2日）
